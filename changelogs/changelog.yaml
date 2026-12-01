@@ -218,3 +218,13 @@ releases:
       - sos-report-ocp-debug-cleanup-path.yml
       - sos-report-tmp-dir.yml
     release_date: '2026-10-18'
+  2.1.1:
+    changes:
+      bugfixes:
+        - rh_case - Fixed GraphQL case creation failure by updating the invalid cluster
+          ID field to `OpenshiftClusterID__c`
+        - rh_case - Fixed REST v3 JSON response handling in 3-post_validation.yml
+    fragments:
+      - rh-raustin_case_creation_result.yml
+      - rh-raustin_graphql_clusterid.yml
+    release_date: '2026-12-01'
