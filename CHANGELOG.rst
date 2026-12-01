@@ -4,6 +4,15 @@ infra.support\_assist Release Notes
 
 .. contents:: Topics
 
+v2.1.1
+======
+
+Bugfixes
+--------
+
+- rh_case - Fixed GraphQL case creation failure by updating the invalid cluster ID field to `OpenshiftClusterID__c`
+- rh_case - Fixed REST v3 JSON response handling in 3-post_validation.yml
+
 v2.1.0
 ======
 
